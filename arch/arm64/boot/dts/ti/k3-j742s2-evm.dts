@@ -26,8 +26,8 @@
 };
 
 &reserved_memory {
-	lpm_memory_region: lpm-memory@ab000000 {
-		reg = <0x00 0xab000000 0x00 0x00300000>;
+	lpm_memory_region: lpm-memory@9e500000 {
+		reg = <0x00 0x9e500000 0x00 0x00300000>;
 		no-map;
 		bootph-all;
 	};
